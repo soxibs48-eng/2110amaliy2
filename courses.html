@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог всех онлайн-курсов — E-Mentor</title>
+  <meta name="description" content="Полный каталог образовательных программ E-Mentor: Motion Design, 3D, UX/UI, Frontend, Python, Аналитика и Маркетинг.">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/catalog.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232B59FF'><path d='M12 3L1 9L12 15L21 10.09V17H23V9M5 13.18V17.18L12 21L19 17.18V13.18L12 17L5 13.18Z'/></svg>">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="index.html" class="logo" aria-label="E-Mentor Главная">
+        <div class="logo-badge">E</div>
+        <div class="logo-text">E-<span>Mentor</span></div>
+      </a>
+
+      <nav class="nav-links" id="mainNav">
+        <div class="nav-item"><a href="index.html">Главная</a></div>
+        <div class="nav-item"><a href="courses.html" class="active">Все курсы</a></div>
+        <div class="nav-item"><a href="about.html">О платформе</a></div>
+        <div class="nav-item"><a href="index.html#mentors">Преподаватели</a></div>
+        <div class="nav-item"><a href="index.html#reviews">Отзывы</a></div>
+        <div class="nav-item"><a href="index.html#faq">FAQ</a></div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Сменить тему">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Подбор курса из каталога">
+          Записаться
+        </button>
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Мобильное меню">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-nav-links">
+      <div class="mobile-nav-item"><a href="index.html">Главная</a></div>
+      <div class="mobile-nav-item"><a href="courses.html">Все курсы</a></div>
+      <div class="mobile-nav-item"><a href="about.html">О платформе</a></div>
+      <div class="mobile-nav-item"><a href="index.html#mentors">Преподаватели</a></div>
+      <div class="mobile-nav-item"><a href="index.html#reviews">Отзывы</a></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Catalog Header & Search Filter Bar -->
+    <section class="catalog-header">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 36px;">
+          <span class="section-tag">Каталог программ</span>
+          <h1 class="section-title">Все курсы платформы E-Mentor</h1>
+          <p class="section-desc">Найдите идеальную программу для старта карьеры в digital с помощью быстрого поиска и фильтров по направлениям.</p>
+        </div>
+
+        <div class="search-filter-box">
+          <div class="search-input-group">
+            <span class="search-input-icon">🔍</span>
+            <input type="text" id="catalogSearchInput" class="search-field" placeholder="Поиск курса по названию или ключевому слову (например: Motion, Figma, Python, 3D)..." aria-label="Поиск по курсам">
+          </div>
+
+          <div class="filter-row">
+            <div class="filter-pills-list">
+              <button class="filter-pill active" data-cat="all">Все направления</button>
+              <button class="filter-pill" data-cat="motion">Motion & 3D</button>
+              <button class="filter-pill" data-cat="ux">UX/UI Дизайн</button>
+              <button class="filter-pill" data-cat="graph">Графика</button>
+              <button class="filter-pill" data-cat="code">Веб-разработка</button>
+              <button class="filter-pill" data-cat="data">Data Science</button>
+              <button class="filter-pill" data-cat="marketing">Маркетинг</button>
+            </div>
+
+            <div class="sort-select-box">
+              <span class="sort-label">Сортировка:</span>
+              <select class="sort-dropdown" id="sortSelect">
+                <option value="popular">По популярности</option>
+                <option value="price-asc">По возрастанию цены</option>
+                <option value="price-desc">По убыванию цены</option>
+                <option value="duration">По длительности</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Results Section -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="results-info-bar">
+          <div>Найдено программ: <span class="results-count-bold" id="resultsCount">8</span></div>
+          <div style="font-size: 0.875rem; color: var(--text-muted);">Обновлено на сезон 2026</div>
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="catalogEmptyState">
+          <div class="empty-icon">🔎</div>
+          <h3 class="empty-title">Курсов не найдено</h3>
+          <p class="empty-desc">Попробуйте изменить поисковый запрос или выбрать другое направление.</p>
+          <button class="btn btn-outline" onclick="document.getElementById('catalogSearchInput').value=''; document.querySelector('.filter-pill[data-cat=\'all\']').click();">
+            Сбросить фильтры
+          </button>
+        </div>
+
+        <!-- Courses Grid -->
+        <div class="courses-grid" id="catalogGrid">
+          <!-- Course 1 -->
+          <article class="course-card catalog-course-item" data-cat="motion">
+            <div class="course-card-banner banner-motion">
+              <span class="course-badge-tag">Хит</span>
+              <span class="course-duration-pill">8 месяцев</span>
+              <div class="course-banner-icon">🎬</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.95</strong> (420 отзывов)</span></div>
+              <h3 class="course-title">Профессия Motion-дизайнер</h3>
+              <p class="course-desc">2D и 3D анимация в After Effects, Cinema 4D и Blender. Кинетическая типографика, VFX и итоговый шоурил.</p>
+              <div class="course-specs"><div class="spec-item">📁 7 проектов</div><div class="spec-item">🎓 С дипломом</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">4 850 ₽/мес</span><span class="price-old">8 100 ₽</span></div>
+                <a href="course.html" class="btn btn-primary btn-sm">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="course-card catalog-course-item" data-cat="ux">
+            <div class="course-card-banner banner-ux">
+              <span class="course-badge-tag">Топ</span>
+              <span class="course-duration-pill">6 месяцев</span>
+              <div class="course-banner-icon">📱</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.92</strong> (310 отзывов)</span></div>
+              <h3 class="course-title">UX/UI Дизайнер интерфейсов</h3>
+              <p class="course-desc">Проектирование мобильных приложений и сервисов в Figma. Пользовательские сценарии, UI-киты и дизайн-системы.</p>
+              <div class="course-specs"><div class="spec-item">📁 5 кейсов</div><div class="spec-item">🤝 Стажировка</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">4 200 ₽/мес</span><span class="price-old">7 000 ₽</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="UX/UI Дизайнер интерфейсов">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="course-card catalog-course-item" data-cat="graph">
+            <div class="course-card-banner banner-graph">
+              <span class="course-badge-tag">Базовый</span>
+              <span class="course-duration-pill">4 месяца</span>
+              <div class="course-banner-icon">🎨</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.88</strong> (195 отзывов)</span></div>
+              <h3 class="course-title">Графический дизайн и брендинг</h3>
+              <p class="course-desc">Создание логотипов, фирменных стилей, рекламных баннеров и полиграфии в Adobe Photoshop и Illustrator.</p>
+              <div class="course-specs"><div class="spec-item">📁 6 работ</div><div class="spec-item">🎯 Фриланс</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">3 600 ₽/мес</span><span class="price-old">6 000 ₽</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Графический дизайн и брендинг">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 4 -->
+          <article class="course-card catalog-course-item" data-cat="code">
+            <div class="course-card-banner banner-code">
+              <span class="course-badge-tag">Frontend</span>
+              <span class="course-duration-pill">9 месяцев</span>
+              <div class="course-banner-icon">💻</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.96</strong> (512 отзывов)</span></div>
+              <h3 class="course-title">Frontend-разработчик на React</h3>
+              <p class="course-desc">HTML5, CSS3, современный JavaScript, React, Next.js и TypeScript. Создание интерактивных приложений под ключ.</p>
+              <div class="course-specs"><div class="spec-item">📁 8 проектов</div><div class="spec-item">💼 Оффер</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">5 100 ₽/мес</span><span class="price-old">8 500 ₽</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Frontend-разработчик на React">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 5 -->
+          <article class="course-card catalog-course-item" data-cat="motion">
+            <div class="course-card-banner banner-motion">
+              <span class="course-badge-tag">3D Art</span>
+              <span class="course-duration-pill">6 месяцев</span>
+              <div class="course-banner-icon">🎮</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.91</strong> (230 отзывов)</span></div>
+              <h3 class="course-title">3D-моделирование в Blender</h3>
+              <p class="course-desc">3D-моделирование для геймдева и рекламы: скульптинг, развертка, текстурирование в Substance Painter и свет.</p>
+              <div class="course-specs"><div class="spec-item">📁 4 3D-сцены</div><div class="spec-item">🚀 ArtStation</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">4 400 ₽/мес</span><span class="price-old">7 300 ₽</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="3D-моделирование в Blender">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 6 -->
+          <article class="course-card catalog-course-item" data-cat="data">
+            <div class="course-card-banner banner-data">
+              <span class="course-badge-tag">AI</span>
+              <span class="course-duration-pill">10 месяцев</span>
+              <div class="course-banner-icon">📊</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.94</strong> (278 отзывов)</span></div>
+              <h3 class="course-title">Data Science и машинное обучение</h3>
+              <p class="course-desc">Python, анализ данных, SQL, алгоритмы машинного обучения и нейросети для прогнозирования и анализа рынка.</p>
+              <div class="course-specs"><div class="spec-item">📁 6 кейсов</div><div class="spec-item">💼 Оффер</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">5 500 ₽/мес</span><span class="price-old">9 200 ₽</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Data Science и машинное обучение">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 7 -->
+          <article class="course-card catalog-course-item" data-cat="marketing">
+            <div class="course-card-banner banner-data">
+              <span class="course-badge-tag">Маркетинг</span>
+              <span class="course-duration-pill">5 месяцев</span>
+              <div class="course-banner-icon">🚀</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.89</strong> (164 отзыва)</span></div>
+              <h3 class="course-title">Интернет-маркетинг и трафик</h3>
+              <p class="course-desc">Контекстная реклама, таргет в соцсетях, веб-аналитика в Яндекс.Метрике и Google Analytics, стратегия запуска воронки продаж.</p>
+              <div class="course-specs"><div class="spec-item">📁 3 кампании</div><div class="spec-item">📈 Рост продаж</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">3 900 ₽/мес</span><span class="price-old">6 500 ₽</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Интернет-маркетинг и трафик">Записаться</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course 8 -->
+          <article class="course-card catalog-course-item" data-cat="code">
+            <div class="course-card-banner banner-code">
+              <span class="course-badge-tag">Backend</span>
+              <span class="course-duration-pill">9 месяцев</span>
+              <div class="course-banner-icon">🐍</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.97</strong> (340 отзывов)</span></div>
+              <h3 class="course-title">Python-разработчик с нуля</h3>
+              <p class="course-desc">Синтаксис Python, ООП, Django, FastAPI, базы данных PostgreSQL и Docker. Разработка backend-сервисов и API.</p>
+              <div class="course-specs"><div class="spec-item">📁 5 веб-сервисов</div><div class="spec-item">💼 Оффер</div></div>
+              <div class="course-price-action">
+                <div class="price-box"><span class="price-current">5 200 ₽/мес</span><span class="price-old">8 700 ₽</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Python-разработчик с нуля">Записаться</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom: 16px;">
+            <div class="logo-badge">E</div>
+            <div class="logo-text">E-<span>Mentor</span></div>
+          </a>
+          <p class="footer-brand-desc">Образовательная онлайн-платформа востребованных digital-профессий с государственной лицензией.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Каталог</h4>
+          <ul class="footer-nav">
+            <li><a href="course.html" class="footer-link">Motion-дизайн</a></li>
+            <li><a href="#" class="footer-link">UX/UI Дизайн</a></li>
+            <li><a href="#" class="footer-link">Разработка</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Контакты</h4>
+          <ul class="footer-nav">
+            <li><span class="footer-link">📞 +7 (800) 555-35-35</span></li>
+            <li><span class="footer-link">✉️ support@e-mentor.ru</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 E-Mentor. Все права защищены.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Universal Modal -->
+  <div class="modal-overlay" id="enrollModal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modalCloseBtn">✕</button>
+      <h3 class="form-title" style="margin-top: 10px;">Запись на обучение</h3>
+      <p class="form-sub">Бронирование места со скидкой 40%</p>
+      <form data-validate id="catalogModalForm">
+        <div class="form-group">
+          <label class="form-label" for="modalCourseName">Программа</label>
+          <input type="text" id="modalCourseName" class="form-input" readonly value="Курс из каталога">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="studentNameCatalog">Имя</label>
+          <input type="text" id="studentNameCatalog" class="form-input" placeholder="Иван" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="studentPhoneCatalog">Телефон</label>
+          <input type="tel" id="studentPhoneCatalog" class="form-input" placeholder="+7 (999) 000-00-00" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 8px;">Записаться</button>
+      </form>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTopBtn" aria-label="Наверх">▲</button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

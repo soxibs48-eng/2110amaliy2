@@ -1,0 +1,459 @@
+/* ==========================================================================
+   E-MENTOR - Course Page Styles (course.css)
+   Syllabus Accordion, Tariff Comparison, Sticky Enrollment Bar, Portfolio
+   ========================================================================== */
+
+/* Breadcrumbs */
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.breadcrumbs a:hover {
+  color: var(--color-primary);
+}
+
+.breadcrumbs-sep {
+  opacity: 0.5;
+}
+
+.breadcrumbs-current {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+/* Course Hero Details */
+.course-hero {
+  padding: 40px 0 60px;
+  background: radial-gradient(circle at 85% 30%, rgba(43, 89, 255, 0.15) 0%, transparent 60%);
+}
+
+.course-hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 48px;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .course-hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.course-meta-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.meta-pill {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.825rem;
+  font-weight: 600;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.meta-pill.highlight {
+  background: var(--color-primary-tint);
+  color: var(--color-primary);
+  border-color: rgba(var(--color-primary-rgb), 0.2);
+}
+
+.meta-pill.fire {
+  background: var(--color-accent-light);
+  color: var(--color-accent);
+  border-color: rgba(255, 94, 54, 0.2);
+}
+
+.course-hero-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+  box-shadow: var(--shadow-xl);
+}
+
+.course-hero-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.hero-price-big {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.hero-price-old {
+  font-size: 1.25rem;
+  text-decoration: line-through;
+  color: var(--text-light);
+}
+
+.hero-price-installment {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.hero-installment-highlight {
+  color: var(--color-success);
+  font-weight: 700;
+}
+
+.course-perks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.perk-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.perk-icon {
+  color: var(--color-primary);
+  font-size: 1.1rem;
+}
+
+/* Software Stack Badges */
+.software-stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 36px;
+}
+
+.software-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+}
+
+.software-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.software-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #FFFFFF;
+}
+
+.software-icon-ae { background: #9999FF; color: #00005B; }
+.software-icon-c4d { background: #002244; color: #FFFFFF; }
+.software-icon-blender { background: #EA7600; color: #FFFFFF; }
+.software-icon-pr { background: #9999FF; color: #00005B; }
+.software-icon-ps { background: #31A8FF; color: #001E36; }
+.software-icon-figma { background: #F24E1E; color: #FFFFFF; }
+
+.software-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.software-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Detailed Course Syllabus */
+.syllabus-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.syllabus-item {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.syllabus-item.active {
+  border-color: var(--color-primary);
+}
+
+.syllabus-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  cursor: pointer;
+  background: transparent;
+  text-align: left;
+  gap: 20px;
+}
+
+.syllabus-module-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.syllabus-module-num {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  background: var(--color-primary-tint);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  min-width: 44px;
+  text-align: center;
+}
+
+.syllabus-module-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.3;
+}
+
+.syllabus-module-meta {
+  font-size: 0.825rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.syllabus-arrow {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-surface-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform var(--transition-normal);
+  color: var(--text-secondary);
+}
+
+.syllabus-item.active .syllabus-arrow {
+  transform: rotate(180deg);
+  background: var(--color-primary);
+  color: var(--text-white);
+}
+
+.syllabus-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+  padding: 0 24px;
+  background: var(--bg-surface-alt);
+}
+
+.syllabus-item.active .syllabus-content {
+  max-height: 500px;
+  padding: 20px 24px 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+.lessons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lesson-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.lesson-check {
+  color: var(--color-success);
+  margin-top: 3px;
+}
+
+/* Tariff Comparison Cards */
+.tariffs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 48px;
+}
+
+@media (max-width: 992px) {
+  .tariffs-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.tariff-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  transition: all var(--transition-normal);
+}
+
+.tariff-card.featured {
+  border: 2px solid var(--color-primary);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-8px);
+}
+
+.tariff-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-primary);
+  color: #FFFFFF;
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.775rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: var(--shadow-primary);
+}
+
+.tariff-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.tariff-desc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.tariff-price-box {
+  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tariff-price {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.tariff-installment {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.tariff-features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 32px;
+  flex-grow: 1;
+}
+
+.tariff-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.925rem;
+  color: var(--text-secondary);
+}
+
+.tariff-feature-item.disabled {
+  color: var(--text-light);
+  text-decoration: line-through;
+}
+
+/* Sticky Enrollment Bar */
+.sticky-enroll-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 850;
+  background: var(--bg-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid var(--bg-glass-border);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+  padding: 14px 0;
+  transform: translateY(100%);
+  transition: transform var(--transition-normal);
+}
+
+.sticky-enroll-bar.active {
+  transform: translateY(0);
+}
+
+.sticky-bar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.sticky-course-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-main);
+}
+
+.sticky-course-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 576px) {
+  .sticky-bar-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Mentor — Образовательная онлайн-платформа востребованных digital-профессий</title>
+  <meta name="description" content="Обучение современным digital-профессиям: Motion Design, UX/UI, Графический дизайн, Frontend и Аналитика с нуля до трудоустройства.">
+  <meta name="keywords" content="онлайн курсы, motion design, обучение дизайну, e-mentor, веб разработка, онлайн образование">
+  <meta property="og:title" content="E-Mentor — Онлайн-платформа профессий будущего">
+  <meta property="og:description" content="Курсы от практиков индустрии с гарантией трудоустройства и персональной поддержкой ментора.">
+  <meta property="og:type" content="website">
+  
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%232B59FF'><path d='M12 3L1 9L12 15L21 10.09V17H23V9M5 13.18V17.18L12 21L19 17.18V13.18L12 17L5 13.18Z'/></svg>">
+</head>
+
+<body>
+
+  <!-- ======================================================================
+       Site Header (Sticky Navbar with Glassmorphism)
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="E-Mentor Главная">
+        <div class="logo-badge">E</div>
+        <div class="logo-text">E-<span>Mentor</span></div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links" id="mainNav" aria-label="Основная навигация">
+        <div class="nav-item"><a href="index.html" class="active">Главная</a></div>
+        <div class="nav-item"><a href="courses.html">Все курсы</a></div>
+        <div class="nav-item"><a href="about.html">О платформе</a></div>
+        <div class="nav-item"><a href="#mentors">Преподаватели</a></div>
+        <div class="nav-item"><a href="#reviews">Отзывы</a></div>
+        <div class="nav-item"><a href="#faq">FAQ</a></div>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Сменить тему оформления" title="Сменить тему">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- CTA Button -->
+        <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Консультация по выбору курса">
+          Записаться
+        </button>
+
+        <!-- Hamburger for Mobile -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Открыть мобильное меню">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-nav-links">
+      <div class="mobile-nav-item"><a href="index.html">Главная</a></div>
+      <div class="mobile-nav-item"><a href="courses.html">Все курсы</a></div>
+      <div class="mobile-nav-item"><a href="about.html">О платформе</a></div>
+      <div class="mobile-nav-item"><a href="#mentors">Преподаватели</a></div>
+      <div class="mobile-nav-item"><a href="#reviews">Отзывы</a></div>
+      <div class="mobile-nav-item"><a href="#faq">FAQ</a></div>
+    </div>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px;">
+      <button class="btn btn-primary btn-lg" style="width: 100%;" data-open-modal data-course-title="Консультация с мобильного">
+        Подобрать курс со скидкой 40%
+      </button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ======================================================================
+         Hero Section with Countdown Timer & Floating Badges
+         ====================================================================== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge-row">
+            <div class="hero-badge-pill">
+              <span class="pulse-dot"></span>
+              Набор открыт • Скидки до 40%
+            </div>
+            <div class="hero-badge-pill">
+              🚀 94% трудоустройство
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Обучение востребованным <span class="text-gradient">digital-профессиям</span> с нуля
+          </h1>
+
+          <p class="hero-desc">
+            Практические онлайн-курсы по Motion Design, UX/UI, веб-разработке и аналитике данных от ведущих экспертов индустрии с персональной поддержкой ментора.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="courses.html" class="btn btn-primary btn-lg">
+              Выбрать курс
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <button class="btn btn-outline btn-lg" data-open-modal data-course-title="Бесплатная консультация">
+              Получить консультацию
+            </button>
+          </div>
+
+          <!-- Countdown Timer for Flash Sale (7h 40m) -->
+          <div class="promo-timer-card">
+            <div class="timer-label">
+              <span class="timer-label-title">🔥 До конца акции со скидкой 40%:</span>
+              <span class="timer-label-sub">Осталось всего 7 мест в группе</span>
+            </div>
+            <div class="countdown-digits">
+              <div class="digit-box">
+                <div class="digit-val" id="timerHours">07</div>
+                <div class="digit-unit">час</div>
+              </div>
+              <div class="digit-sep">:</div>
+              <div class="digit-box">
+                <div class="digit-val" id="timerMins">40</div>
+                <div class="digit-unit">мин</div>
+              </div>
+              <div class="digit-sep">:</div>
+              <div class="digit-box">
+                <div class="digit-val" id="timerSecs">00</div>
+                <div class="digit-unit">сек</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Area -->
+        <div class="hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="assets/images/hero_student_smile.jpg" alt="Студент платформы E-Mentor" class="hero-main-img">
+          </div>
+
+          <!-- Floating Badge 1 (Top Left) -->
+          <div class="floating-badge badge-top-left">
+            <div class="badge-icon">⭐</div>
+            <div>
+              <div class="badge-info-title">4.9 / 5.0 Рейтинг</div>
+              <div class="badge-info-sub">Более 3 200 отзывов</div>
+            </div>
+          </div>
+
+          <!-- Floating Badge 2 (Bottom Right) -->
+          <div class="floating-badge badge-bottom-right">
+            <div class="badge-icon">🎓</div>
+            <div>
+              <div class="badge-info-title">Государственный диплом</div>
+              <div class="badge-info-sub">+ Международный сертификат</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Stats Counter Banner
+         ====================================================================== -->
+    <section class="stats-banner">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-num">120+</div>
+          <div class="stat-label">Практических курсов и программ</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">15 000+</div>
+          <div class="stat-label">Выпускников по всему миру</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">94%</div>
+          <div class="stat-label">Трудоустройство в первые 3 месяца</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">45+</div>
+          <div class="stat-label">Менторов из Yandex, Sila Sveta, Ozon</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Categories / Directions of Study
+         ====================================================================== -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Направления</span>
+          <h2 class="section-title">Чему вы можете научиться</h2>
+          <p class="section-desc">Выбирайте профессию по душе — от креативной 3D-графики и моушн-дизайна до программирования и бизнес-аналитики.</p>
+        </div>
+
+        <div class="categories-grid">
+          <a href="courses.html?cat=motion" class="category-card">
+            <div class="category-icon">🎬</div>
+            <div>
+              <div class="category-title">Motion Design & 3D</div>
+              <div class="category-count">14 курсов • С нуля</div>
+            </div>
+          </a>
+
+          <a href="courses.html?cat=ux" class="category-card">
+            <div class="category-icon">📱</div>
+            <div>
+              <div class="category-title">UX/UI Дизайн</div>
+              <div class="category-count">18 курсов • Проекты в Figma</div>
+            </div>
+          </a>
+
+          <a href="courses.html?cat=graph" class="category-card">
+            <div class="category-icon">🎨</div>
+            <div>
+              <div class="category-title">Графика & Брендинг</div>
+              <div class="category-count">12 курсов • Айдентика</div>
+            </div>
+          </a>
+
+          <a href="courses.html?cat=dev" class="category-card">
+            <div class="category-icon">💻</div>
+            <div>
+              <div class="category-title">Веб-разработка</div>
+              <div class="category-count">24 курса • HTML, React, Node</div>
+            </div>
+          </a>
+
+          <a href="courses.html?cat=data" class="category-card">
+            <div class="category-icon">📊</div>
+            <div>
+              <div class="category-title">Data Science & AI</div>
+              <div class="category-count">10 курсов • Python, ML</div>
+            </div>
+          </a>
+
+          <a href="courses.html?cat=marketing" class="category-card">
+            <div class="category-icon">🚀</div>
+            <div>
+              <div class="category-title">Маркетинг & PR</div>
+              <div class="category-count">16 курсов • Таргет, SMM</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Featured Courses Section with Live Interactive Filter Tabs
+         ====================================================================== -->
+    <section class="section" id="courses" style="background: var(--bg-surface-alt);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Популярные программы</span>
+          <h2 class="section-title">Лучшие курсы для быстрого старта</h2>
+          <p class="section-desc">Актуальные программы обучения с упором на реальную практику, кейсы в портфолио и поддержку наставников.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">Все направления</button>
+          <button class="filter-btn" data-filter="motion">Motion & 3D</button>
+          <button class="filter-btn" data-filter="design">Дизайн</button>
+          <button class="filter-btn" data-filter="code">Разработка</button>
+          <button class="filter-btn" data-filter="data">Аналитика</button>
+        </div>
+
+        <!-- Course Cards Grid -->
+        <div class="courses-grid">
+          <!-- Card 1: Motion Design (Flagship course link to course.html) -->
+          <article class="course-card" data-category="motion">
+            <div class="course-card-banner banner-motion">
+              <span class="course-badge-tag">Хит продаж</span>
+              <span class="course-duration-pill">8 месяцев</span>
+              <div class="course-banner-icon">🎬</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row">
+                <span class="stars">★★★★★</span>
+                <span><strong>4.95</strong> (420 отзывов)</span>
+              </div>
+              <h3 class="course-title">Профессия Motion-дизайнер</h3>
+              <p class="course-desc">Создание 2D и 3D анимации, кинетической типографики и визуальных эффектов в After Effects и Cinema 4D с нуля до уровня Middle.</p>
+              <div class="course-specs">
+                <div class="spec-item">📁 7 работ в портфолио</div>
+                <div class="spec-item">🎓 С дипломом</div>
+              </div>
+              <div class="course-price-action">
+                <div class="price-box">
+                  <span class="price-current">4 850 ₽/мес</span>
+                  <span class="price-old">8 100 ₽</span>
+                </div>
+                <a href="course.html" class="btn btn-primary btn-sm">
+                  Подробнее
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: UX/UI Дизайн -->
+          <article class="course-card" data-category="design">
+            <div class="course-card-banner banner-ux">
+              <span class="course-badge-tag">Топ 2026</span>
+              <span class="course-duration-pill">6 месяцев</span>
+              <div class="course-banner-icon">📱</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row">
+                <span class="stars">★★★★★</span>
+                <span><strong>4.92</strong> (310 отзывов)</span>
+              </div>
+              <h3 class="course-title">UX/UI Дизайнер интерфейсов</h3>
+              <p class="course-desc">Проектирование мобильных приложений и веб-сервисов в Figma. Юзабилити-тестирование, CJM, дизайн-системы и адаптивный дизайн.</p>
+              <div class="course-specs">
+                <div class="spec-item">📁 5 кейсов в портфолио</div>
+                <div class="spec-item">🤝 Стажировка</div>
+              </div>
+              <div class="course-price-action">
+                <div class="price-box">
+                  <span class="price-current">4 200 ₽/мес</span>
+                  <span class="price-old">7 000 ₽</span>
+                </div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="UX/UI Дизайнер интерфейсов">
+                  Записаться
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Графический дизайн -->
+          <article class="course-card" data-category="design">
+            <div class="course-card-banner banner-graph">
+              <span class="course-badge-tag">Быстрый старт</span>
+              <span class="course-duration-pill">4 месяца</span>
+              <div class="course-banner-icon">🎨</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row">
+                <span class="stars">★★★★★</span>
+                <span><strong>4.88</strong> (195 отзывов)</span>
+              </div>
+              <h3 class="course-title">Графический дизайн и брендинг</h3>
+              <p class="course-desc">Разработка логотипов, айдентики брендов, рекламных креативов и полиграфии в Adobe Photoshop, Illustrator и InDesign.</p>
+              <div class="course-specs">
+                <div class="spec-item">📁 6 работ в портфолио</div>
+                <div class="spec-item">🎯 Фриланс-старт</div>
+              </div>
+              <div class="course-price-action">
+                <div class="price-box">
+                  <span class="price-current">3 600 ₽/мес</span>
+                  <span class="price-old">6 000 ₽</span>
+                </div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Графический дизайн и брендинг">
+                  Записаться
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Frontend-разработка -->
+          <article class="course-card" data-category="code">
+            <div class="course-card-banner banner-code">
+              <span class="course-badge-tag">Высокий доход</span>
+              <span class="course-duration-pill">9 месяцев</span>
+              <div class="course-banner-icon">💻</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row">
+                <span class="stars">★★★★★</span>
+                <span><strong>4.96</strong> (512 отзывов)</span>
+              </div>
+              <h3 class="course-title">Frontend-разработчик на React</h3>
+              <p class="course-desc">Вёрстка HTML5/CSS3, современный JavaScript (ES6+), React, TypeScript и создание интерактивных веб-приложений под ключ.</p>
+              <div class="course-specs">
+                <div class="spec-item">📁 8 проектов на GitHub</div>
+                <div class="spec-item">💼 Гарантия работы</div>
+              </div>
+              <div class="course-price-action">
+                <div class="price-box">
+                  <span class="price-current">5 100 ₽/мес</span>
+                  <span class="price-old">8 500 ₽</span>
+                </div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Frontend-разработчик на React">
+                  Записаться
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: 3D Моделирование -->
+          <article class="course-card" data-category="motion">
+            <div class="course-card-banner banner-motion">
+              <span class="course-badge-tag">Gamedev</span>
+              <span class="course-duration-pill">6 месяцев</span>
+              <div class="course-banner-icon">🎮</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row">
+                <span class="stars">★★★★★</span>
+                <span><strong>4.91</strong> (230 отзывов)</span>
+              </div>
+              <h3 class="course-title">3D-моделирование в Blender</h3>
+              <p class="course-desc">Создание 3D-моделей для игр, рекламы и метаверсов: скульптинг, текстурирование в Substance Painter, риггинг и рендеринг.</p>
+              <div class="course-specs">
+                <div class="spec-item">📁 4 игровые 3D-сцены</div>
+                <div class="spec-item">🚀 Портфолио на ArtStation</div>
+              </div>
+              <div class="course-price-action">
+                <div class="price-box">
+                  <span class="price-current">4 400 ₽/мес</span>
+                  <span class="price-old">7 300 ₽</span>
+                </div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="3D-моделирование в Blender">
+                  Записаться
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Data Science -->
+          <article class="course-card" data-category="data">
+            <div class="course-card-banner banner-data">
+              <span class="course-badge-tag">AI & Machine Learning</span>
+              <span class="course-duration-pill">10 месяцев</span>
+              <div class="course-banner-icon">📊</div>
+            </div>
+            <div class="course-card-body">
+              <div class="course-rating-row">
+                <span class="stars">★★★★★</span>
+                <span><strong>4.94</strong> (278 отзывов)</span>
+              </div>
+              <h3 class="course-title">Data Science и машинное обучение</h3>
+              <p class="course-desc">Анализ больших данных, Python, SQL, обучение нейросетей и решение бизнес-задач для банков и финтех-компаний.</p>
+              <div class="course-specs">
+                <div class="spec-item">📁 6 Kaggle кейсов</div>
+                <div class="spec-item">💼 Оффер от 130 000 ₽</div>
+              </div>
+              <div class="course-price-action">
+                <div class="price-box">
+                  <span class="price-current">5 500 ₽/мес</span>
+                  <span class="price-old">9 200 ₽</span>
+                </div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Data Science и машинное обучение">
+                  Записаться
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 48px;">
+          <a href="courses.html" class="btn btn-outline btn-lg">
+            Посмотреть все 120+ курсов каталога
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Format of Learning ("Как проходит обучение")
+         ====================================================================== -->
+    <section class="section learning-format" id="format">
+      <div class="container format-grid">
+        <div class="format-content">
+          <span class="section-tag">Методика обучения</span>
+          <h2 class="section-title">Как устроен процесс обучения в E-Mentor</h2>
+          <p class="section-desc" style="margin-bottom: 32px;">
+            Мы совмещаем гибкий график онлайн-уроков с индивидуальным наставничеством от действующих арт-директоров и senior-специалистов.
+          </p>
+
+          <div class="steps-list">
+            <div class="step-card">
+              <div class="step-number">01</div>
+              <div>
+                <h3 class="step-content-title">Интерактивные видеолекции и скринкасты</h3>
+                <p class="step-content-desc">Смотрите короткие емкие уроки в любое удобное время на компьютере или смартфоне с пожизненным доступом.</p>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-number">02</div>
+              <div>
+                <h3 class="step-content-title">Практические задания на реальных брифах</h3>
+                <p class="step-content-desc">Закрепляйте теорию на задачах реальных заказчиков. Никаких шаблонных тестов — только боевой опыт.</p>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-number">03</div>
+              <div>
+                <h3 class="step-content-title">Разбор домашних заданий ментором за 24ч</h3>
+                <p class="step-content-desc">Каждую вашу работу детально разбирает практикующий эксперт, указывает на ошибки и помогает довести до идеала.</p>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-number">04</div>
+              <div>
+                <h3 class="step-content-title">Дипломный проект и помощь в трудоустройстве</h3>
+                <p class="step-content-desc">Защищаете финальный проект перед HR-специалистами партнерских компаний и получаете оффер.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="format-media">
+          <img src="assets/images/format_learning.jpg" alt="Процесс онлайн-обучения в E-Mentor" class="format-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Instructors & Mentors
+         ====================================================================== -->
+    <section class="section" id="mentors">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Преподаватели</span>
+          <h2 class="section-title">Учитесь у лучших практиков индустрии</h2>
+          <p class="section-desc">Наши менторы — действующие ведущие специалисты и арт-директоры крупнейших технологических компаний.</p>
+        </div>
+
+        <div class="mentors-grid">
+          <!-- Mentor 1 -->
+          <div class="mentor-card">
+            <div class="mentor-avatar-wrapper">
+              <img src="assets/images/teacher1.jpg" alt="Дмитрий Соколов" class="mentor-avatar">
+            </div>
+            <h3 class="mentor-name">Дмитрий Соколов</h3>
+            <div class="mentor-role">Lead Motion Designer</div>
+            <div class="mentor-company-badge">Sila Sveta • 9 лет опыта</div>
+            <p class="mentor-bio">Создавал анимационные шоу для международных брендов, фестивалей света и рекламы Nike и BMW.</p>
+          </div>
+
+          <!-- Mentor 2 -->
+          <div class="mentor-card">
+            <div class="mentor-avatar-wrapper">
+              <img src="assets/images/teacher2.jpg" alt="Анна Мельникова" class="mentor-avatar">
+            </div>
+            <h3 class="mentor-name">Анна Мельникова</h3>
+            <div class="mentor-role">Senior Product Designer</div>
+            <div class="mentor-company-badge">Яндекс • 7 лет опыта</div>
+            <p class="mentor-bio">Курирует дизайн финтех-сервисов, автор популярной дизайн-системы и спикер дизайн-конференций.</p>
+          </div>
+
+          <!-- Mentor 3 -->
+          <div class="mentor-card">
+            <div class="mentor-avatar-wrapper">
+              <img src="assets/images/teacher3.jpg" alt="Михаил Волков" class="mentor-avatar">
+            </div>
+            <h3 class="mentor-name">Михаил Волков</h3>
+            <div class="mentor-role">Art Director & 3D Artist</div>
+            <div class="mentor-company-badge">Ozon • 8 лет опыта</div>
+            <p class="mentor-bio">Эксперт по Cinema 4D и Octane Render. Специализируется на рекламных 3D-роликах и визуале брендов.</p>
+          </div>
+
+          <!-- Mentor 4 -->
+          <div class="mentor-card">
+            <div class="mentor-avatar-wrapper">
+              <img src="assets/images/teacher4.jpg" alt="Елена Орлова" class="mentor-avatar">
+            </div>
+            <h3 class="mentor-name">Елена Орлова</h3>
+            <div class="mentor-role">Lead Frontend Engineer</div>
+            <div class="mentor-company-badge">VK • 6 лет опыта</div>
+            <p class="mentor-bio">Разрабатывает высоконагруженные интерфейсы на React & TypeScript, обучила более 800 разработчиков.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Testimonials & Student Reviews
+         ====================================================================== -->
+    <section class="section" id="reviews" style="background: var(--bg-surface-alt);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Истории успеха</span>
+          <h2 class="section-title">Что говорят наши выпускники</h2>
+          <p class="section-desc">Более 15 000 студентов уже изменили свою карьеру благодаря обучению на платформе E-Mentor.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Review 1 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">
+                «Пришел на курс по Motion-дизайну с нулевыми знаниями в After Effects. За 8 месяцев собрал мощный шоурил из 7 работ. На третий месяц после выпуска устроился в digital-агентство с зарплатой в 110 000 ₽!»
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img src="assets/images/teacher5.jpg" alt="Рустам Каримов" class="author-avatar">
+              <div>
+                <div class="author-name">Рустам Каримов</div>
+                <div class="author-role">Motion Designer в BBDO • Выпуск 2025</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">
+                «Главное достоинство платформы — фидбек ментора. Не сухие отписки, а подробный видеоразбор каждого файла и макета. Это помогло избежать типичных ошибок новичков и сразу научиться работать по стандартам индустрии.»
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img src="assets/images/discount_woman.jpg" alt="Алина Смирнова" class="author-avatar">
+              <div>
+                <div class="author-name">Алина Смирнова</div>
+                <div class="author-role">UX/UI Дизайнер в Tinkoff • Выпуск 2025</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="testimonial-card">
+            <div>
+              <div class="testimonial-stars">★★★★★</div>
+              <p class="testimonial-text">
+                «Совмещал обучение с основной работой юриста. Уроки по 15–20 минут очень удобно смотреть по вечерам. Карьерный центр помог составить резюме и подготовил к собеседованиям. Очень рекомендую!»
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img src="assets/images/teacher6.jpg" alt="Илья Нестеров" class="author-avatar">
+              <div>
+                <div class="author-name">Илья Нестеров</div>
+                <div class="author-role">Frontend разработчик • Выпуск 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         Interactive FAQ Accordion
+         ====================================================================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Частые вопросы</span>
+          <h2 class="section-title">Всё, что вам нужно знать</h2>
+          <p class="section-desc">Ответы на самые популярные вопросы об обучении, оплате и гарантиях.</p>
+        </div>
+
+        <div class="faq-container">
+          <!-- FAQ 1 -->
+          <div class="faq-item active">
+            <button class="faq-trigger" aria-expanded="true">
+              <span>Смогу ли я учиться, если у меня нет опыта и профильного образования?</span>
+              <div class="faq-icon">▼</div>
+            </button>
+            <div class="faq-body">
+              Да, абсолютно! 85% наших студентов начинают с полного нуля. Программа построена последовательно — от самых базовых понятий и настройки программ до сложных коммерческих кейсов. Менторы сопровождают вас на каждом шаге.
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Сколько времени в неделю необходимо уделять занятиям?</span>
+              <div class="faq-icon">▼</div>
+            </button>
+            <div class="faq-body">
+              В среднем достаточно 6–8 часов в неделю. Вы можете учиться в своем темпе: все лекции записаны заранее и доступны 24/7 в личном кабинете.
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Как работает гарантия трудоустройства?</span>
+              <div class="faq-icon">▼</div>
+            </button>
+            <div class="faq-body">
+              Наш карьерный центр помогает составить продающее резюме, оформить кейсы на Behance и GitHub, организует тестовые собеседования и направляет ваше портфолио напрямую в HR-отделы компаний-партнеров. Если после всех этапов вы не найдете работу — мы вернем деньги.
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Есть ли беспроцентная рассрочка?</span>
+              <div class="faq-icon">▼</div>
+            </button>
+            <div class="faq-body">
+              Да, мы предоставляем беспроцентную рассрочку от банков-партнеров на срок до 24 месяцев. Первый платеж списывается только через месяц после старта обучения.
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button class="faq-trigger" aria-expanded="false">
+              <span>Какой документ выдается после окончания обучения?</span>
+              <div class="faq-icon">▼</div>
+            </button>
+            <div class="faq-body">
+              Вы получаете официальный диплом установленного образца о профессиональной переподготовке, а также международный электронный сертификат на английском языке с уникальным ID для верификации работодателем.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CTA Promo & Lead Form Section
+         ====================================================================== -->
+    <section class="container">
+      <div class="cta-section">
+        <div class="container cta-grid">
+          <div>
+            <h2 class="cta-title">Сделайте первый шаг к новой высокооплачиваемой профессии</h2>
+            <p class="cta-desc">
+              Оставьте заявку прямо сейчас, зафиксируйте персональную скидку 40% и получите бесплатную консультацию карьерного эксперта.
+            </p>
+            <div class="cta-features">
+              <div class="cta-feature-item">✓ Бесплатный тестовый доступ к первым 3 модулям</div>
+              <div class="cta-feature-item">✓ Персональный подбор направления под ваши навыки</div>
+              <div class="cta-feature-item">✓ Беспроцентная рассрочка от 3 600 ₽/мес</div>
+            </div>
+          </div>
+
+          <div class="lead-form-card">
+            <h3 class="form-title">Записаться на курс</h3>
+            <p class="form-sub">Заполните форму, и мы свяжемся с вами в течение 10 минут</p>
+            
+            <form data-validate id="heroLeadForm">
+              <div class="form-group">
+                <label class="form-label" for="leadName">Ваше имя</label>
+                <input type="text" id="leadName" class="form-input" placeholder="Иван Иванов" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="leadPhone">Номер телефона</label>
+                <input type="tel" id="leadPhone" class="form-input" placeholder="+7 (999) 000-00-00" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="leadCourse">Интересующее направление</label>
+                <select id="leadCourse" class="form-select">
+                  <option value="motion">Motion Design & 3D анимация</option>
+                  <option value="ux">UX/UI Дизайн интерфейсов</option>
+                  <option value="graph">Графический дизайн и брендинг</option>
+                  <option value="frontend">Frontend-разработка (React)</option>
+                  <option value="data">Data Science и искусственный интеллект</option>
+                  <option value="other">Помочь с выбором направления</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-accent btn-lg" style="width: 100%;">
+                Получить скидку 40% и начать
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Site Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom: 16px;">
+            <div class="logo-badge">E</div>
+            <div class="logo-text">E-<span>Mentor</span></div>
+          </a>
+          <p class="footer-brand-desc">
+            Ведущая образовательная онлайн-платформа по подготовке digital-специалистов с государственной лицензией и гарантией трудоустройства.
+          </p>
+          <div class="footer-socials">
+            <a href="https://t.me" class="btn-icon-circle" aria-label="Telegram" target="_blank" rel="noopener">✈️</a>
+            <a href="https://vk.com" class="btn-icon-circle" aria-label="VK" target="_blank" rel="noopener">🌐</a>
+            <a href="https://youtube.com" class="btn-icon-circle" aria-label="YouTube" target="_blank" rel="noopener">▶️</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Направления</h4>
+          <ul class="footer-nav">
+            <li><a href="course.html" class="footer-link">Motion Design</a></li>
+            <li><a href="courses.html?cat=ux" class="footer-link">UX/UI Дизайн</a></li>
+            <li><a href="courses.html?cat=graph" class="footer-link">Графический дизайн</a></li>
+            <li><a href="courses.html?cat=dev" class="footer-link">Веб-разработка</a></li>
+            <li><a href="courses.html?cat=data" class="footer-link">Data Science</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Обучение</h4>
+          <ul class="footer-nav">
+            <li><a href="about.html" class="footer-link">О платформе</a></li>
+            <li><a href="#format" class="footer-link">Как учиться</a></li>
+            <li><a href="#mentors" class="footer-link">Преподаватели</a></li>
+            <li><a href="#reviews" class="footer-link">Отзывы студентов</a></li>
+            <li><a href="#faq" class="footer-link">Частые вопросы</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Контакты</h4>
+          <ul class="footer-nav">
+            <li><span class="footer-link">📞 +7 (800) 555-35-35</span></li>
+            <li><span class="footer-link">✉️ support@e-mentor.ru</span></li>
+            <li><span class="footer-link">📍 г. Москва, Пресненская наб., 12</span></li>
+            <li><span class="footer-link">⏰ Ежедневно с 09:00 до 21:00</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 E-Mentor. Все права защищены. Государственная лицензия №041285.</div>
+        <div style="display: flex; gap: 20px;">
+          <a href="#" class="footer-link">Политика конфиденциальности</a>
+          <a href="#" class="footer-link">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Universal Enrollment Modal
+       ====================================================================== -->
+  <div class="modal-overlay" id="enrollModal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Закрыть модальное окно">✕</button>
+      <h3 class="form-title" style="margin-top: 10px;">Запись на обучение</h3>
+      <p class="form-sub">Оставьте контакты для бронирования места со скидкой 40%</p>
+
+      <form data-validate id="modalEnrollForm">
+        <div class="form-group">
+          <label class="form-label" for="modalCourseName">Выбранный курс</label>
+          <input type="text" id="modalCourseName" class="form-input" readonly value="Motion-дизайн">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="modalStudentName">Ваше имя</label>
+          <input type="text" id="modalStudentName" class="form-input" placeholder="Александр" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="modalStudentPhone">Телефон</label>
+          <input type="tel" id="modalStudentPhone" class="form-input" placeholder="+7 (999) 000-00-00" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="modalStudentEmail">Email для доступа к урокам</label>
+          <input type="email" id="modalStudentEmail" class="form-input" placeholder="alex@gmail.com" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 8px;">
+          Подтвердить запись
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="Вернуться наверх" title="Наверх">
+    ▲
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
