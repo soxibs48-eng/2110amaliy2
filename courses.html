@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru" data-theme="light">
+<html lang="uz" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Каталог всех онлайн-курсов — E-Mentor</title>
-  <meta name="description" content="Полный каталог образовательных программ E-Mentor: Motion Design, 3D, UX/UI, Frontend, Python, Аналитика и Маркетинг.">
+  <title>Barcha onlayn kurslar katalogi — E-Mentor</title>
+  <meta name="description" content="E-Mentor ta’lim dasturlarining to‘liq katalogi: Motion Design, 3D, UX/UI, Frontend, Python, Data Science va Marketing.">
 
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/catalog.css">
@@ -15,28 +15,28 @@
   <!-- Header -->
   <header class="site-header" id="siteHeader">
     <div class="container navbar">
-      <a href="index.html" class="logo" aria-label="E-Mentor Главная">
+      <a href="index.html" class="logo" aria-label="E-Mentor Bosh sahifa">
         <div class="logo-badge">E</div>
         <div class="logo-text">E-<span>Mentor</span></div>
       </a>
 
-      <nav class="nav-links" id="mainNav">
-        <div class="nav-item"><a href="index.html">Главная</a></div>
-        <div class="nav-item"><a href="courses.html" class="active">Все курсы</a></div>
-        <div class="nav-item"><a href="about.html">О платформе</a></div>
-        <div class="nav-item"><a href="index.html#mentors">Преподаватели</a></div>
-        <div class="nav-item"><a href="index.html#reviews">Отзывы</a></div>
+      <nav class="nav-links" id="mainNav" aria-label="Asosiy navigatsiya">
+        <div class="nav-item"><a href="index.html">Bosh sahifa</a></div>
+        <div class="nav-item"><a href="courses.html" class="active">Barcha kurslar</a></div>
+        <div class="nav-item"><a href="about.html">Platforma haqida</a></div>
+        <div class="nav-item"><a href="index.html#mentors">O‘qituvchilar</a></div>
+        <div class="nav-item"><a href="index.html#reviews">Fikrlar</a></div>
         <div class="nav-item"><a href="index.html#faq">FAQ</a></div>
       </nav>
 
       <div class="header-actions">
-        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Сменить тему">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Mavzuni o‘zgartirish" title="Mavzuni o‘zgartirish">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Подбор курса из каталога">
-          Записаться
+        <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Katalogdan kurs tanlash">
+          Yozilish
         </button>
-        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Мобильное меню">
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Mobil menyu">
           <span class="hamburger-line"></span>
           <span class="hamburger-line"></span>
           <span class="hamburger-line"></span>
@@ -48,11 +48,17 @@
   <!-- Mobile Drawer -->
   <div class="mobile-drawer" id="mobileDrawer">
     <div class="mobile-nav-links">
-      <div class="mobile-nav-item"><a href="index.html">Главная</a></div>
-      <div class="mobile-nav-item"><a href="courses.html">Все курсы</a></div>
-      <div class="mobile-nav-item"><a href="about.html">О платформе</a></div>
-      <div class="mobile-nav-item"><a href="index.html#mentors">Преподаватели</a></div>
-      <div class="mobile-nav-item"><a href="index.html#reviews">Отзывы</a></div>
+      <div class="mobile-nav-item"><a href="index.html">Bosh sahifa</a></div>
+      <div class="mobile-nav-item"><a href="courses.html">Barcha kurslar</a></div>
+      <div class="mobile-nav-item"><a href="about.html">Platforma haqida</a></div>
+      <div class="mobile-nav-item"><a href="index.html#mentors">O‘qituvchilar</a></div>
+      <div class="mobile-nav-item"><a href="index.html#reviews">Fikrlar</a></div>
+      <div class="mobile-nav-item"><a href="index.html#faq">FAQ</a></div>
+    </div>
+    <div style="margin-top: auto;">
+      <button class="btn btn-primary btn-lg" style="width: 100%;" data-open-modal data-course-title="Katalogdan kurs tanlash">
+        Kursga yozilish
+      </button>
     </div>
   </div>
 
@@ -61,35 +67,35 @@
     <section class="catalog-header">
       <div class="container">
         <div class="section-header" style="margin-bottom: 36px;">
-          <span class="section-tag">Каталог программ</span>
-          <h1 class="section-title">Все курсы платформы E-Mentor</h1>
-          <p class="section-desc">Найдите идеальную программу для старта карьеры в digital с помощью быстрого поиска и фильтров по направлениям.</p>
+          <span class="section-tag">Dasturlar katalogi</span>
+          <h1 class="section-title">E-Mentor platformasining barcha kurslari</h1>
+          <p class="section-desc">Tezkor qidiruv va yo‘nalishlar bo‘yicha filtrlar yordamida digital sohada karyera boshlash uchun eng mos dasturni toping.</p>
         </div>
 
         <div class="search-filter-box">
           <div class="search-input-group">
             <span class="search-input-icon">🔍</span>
-            <input type="text" id="catalogSearchInput" class="search-field" placeholder="Поиск курса по названию или ключевому слову (например: Motion, Figma, Python, 3D)..." aria-label="Поиск по курсам">
+            <input type="text" id="catalogSearchInput" class="search-field" placeholder="Kurs nomi yoki kalit so‘z bo‘yicha qidirish (masalan: Motion, Figma, Python, 3D)..." aria-label="Kurslar bo‘yicha qidirish">
           </div>
 
           <div class="filter-row">
             <div class="filter-pills-list">
-              <button class="filter-pill active" data-cat="all">Все направления</button>
+              <button class="filter-pill active" data-cat="all">Barcha yo‘nalishlar</button>
               <button class="filter-pill" data-cat="motion">Motion & 3D</button>
-              <button class="filter-pill" data-cat="ux">UX/UI Дизайн</button>
-              <button class="filter-pill" data-cat="graph">Графика</button>
-              <button class="filter-pill" data-cat="code">Веб-разработка</button>
+              <button class="filter-pill" data-cat="ux">UX/UI Dizayn</button>
+              <button class="filter-pill" data-cat="graph">Grafika</button>
+              <button class="filter-pill" data-cat="code">Veb-dasturlash</button>
               <button class="filter-pill" data-cat="data">Data Science</button>
-              <button class="filter-pill" data-cat="marketing">Маркетинг</button>
+              <button class="filter-pill" data-cat="marketing">Marketing</button>
             </div>
 
             <div class="sort-select-box">
-              <span class="sort-label">Сортировка:</span>
+              <label class="sort-label" for="sortSelect">Saralash:</label>
               <select class="sort-dropdown" id="sortSelect">
-                <option value="popular">По популярности</option>
-                <option value="price-asc">По возрастанию цены</option>
-                <option value="price-desc">По убыванию цены</option>
-                <option value="duration">По длительности</option>
+                <option value="popular">Ommabopligi bo‘yicha</option>
+                <option value="price-asc">Narxi: arzondan qimmatga</option>
+                <option value="price-desc">Narxi: qimmatdan arzonga</option>
+                <option value="duration">Davomiyligi bo‘yicha</option>
               </select>
             </div>
           </div>
@@ -101,170 +107,170 @@
     <section class="section" style="padding-top: 0;">
       <div class="container">
         <div class="results-info-bar">
-          <div>Найдено программ: <span class="results-count-bold" id="resultsCount">8</span></div>
-          <div style="font-size: 0.875rem; color: var(--text-muted);">Обновлено на сезон 2026</div>
+          <div>Topilgan dasturlar: <span class="results-count-bold" id="resultsCount">8</span></div>
+          <div style="font-size: 0.875rem; color: var(--text-muted);">2026-yilgi mavsum uchun yangilangan</div>
         </div>
 
         <!-- Empty State -->
         <div class="empty-state" id="catalogEmptyState">
           <div class="empty-icon">🔎</div>
-          <h3 class="empty-title">Курсов не найдено</h3>
-          <p class="empty-desc">Попробуйте изменить поисковый запрос или выбрать другое направление.</p>
+          <h3 class="empty-title">Hech qanday kurs topilmadi</h3>
+          <p class="empty-desc">Qidiruv so‘rovini o‘zgartirib ko‘ring yoki boshqa yo‘nalishni tanlang.</p>
           <button class="btn btn-outline" onclick="document.getElementById('catalogSearchInput').value=''; document.querySelector('.filter-pill[data-cat=\'all\']').click();">
-            Сбросить фильтры
+            Filtrlarni tozalash
           </button>
         </div>
 
         <!-- Courses Grid -->
         <div class="courses-grid" id="catalogGrid">
           <!-- Course 1 -->
-          <article class="course-card catalog-course-item" data-cat="motion">
+          <article class="course-card catalog-course-item" data-cat="motion" data-price="650000" data-duration="8">
             <div class="course-card-banner banner-motion">
-              <span class="course-badge-tag">Хит</span>
-              <span class="course-duration-pill">8 месяцев</span>
+              <span class="course-badge-tag">Eng ommabop</span>
+              <span class="course-duration-pill">8 oy</span>
               <div class="course-banner-icon">🎬</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.95</strong> (420 отзывов)</span></div>
-              <h3 class="course-title">Профессия Motion-дизайнер</h3>
-              <p class="course-desc">2D и 3D анимация в After Effects, Cinema 4D и Blender. Кинетическая типографика, VFX и итоговый шоурил.</p>
-              <div class="course-specs"><div class="spec-item">📁 7 проектов</div><div class="spec-item">🎓 С дипломом</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.95</strong> (420 ta fikr)</span></div>
+              <h3 class="course-title">Motion-dizayner kasbi</h3>
+              <p class="course-desc">After Effects, Cinema 4D va Blender’da 2D hamda 3D animatsiya. Kinetik tipografika, VFX va yakuniy showreel.</p>
+              <div class="course-specs"><div class="spec-item">📁 7 ta loyiha</div><div class="spec-item">🎓 Diplom beriladi</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">4 850 ₽/мес</span><span class="price-old">8 100 ₽</span></div>
-                <a href="course.html" class="btn btn-primary btn-sm">Подробнее</a>
+                <div class="price-box"><span class="price-current">650 000 so‘m/oy</span><span class="price-old">1 080 000 so‘m</span></div>
+                <a href="course.html" class="btn btn-primary btn-sm">Batafsil</a>
               </div>
             </div>
           </article>
 
           <!-- Course 2 -->
-          <article class="course-card catalog-course-item" data-cat="ux">
+          <article class="course-card catalog-course-item" data-cat="ux" data-price="560000" data-duration="6">
             <div class="course-card-banner banner-ux">
-              <span class="course-badge-tag">Топ</span>
-              <span class="course-duration-pill">6 месяцев</span>
+              <span class="course-badge-tag">Top</span>
+              <span class="course-duration-pill">6 oy</span>
               <div class="course-banner-icon">📱</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.92</strong> (310 отзывов)</span></div>
-              <h3 class="course-title">UX/UI Дизайнер интерфейсов</h3>
-              <p class="course-desc">Проектирование мобильных приложений и сервисов в Figma. Пользовательские сценарии, UI-киты и дизайн-системы.</p>
-              <div class="course-specs"><div class="spec-item">📁 5 кейсов</div><div class="spec-item">🤝 Стажировка</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.92</strong> (310 ta fikr)</span></div>
+              <h3 class="course-title">UX/UI interfeys dizayneri</h3>
+              <p class="course-desc">Figma’da mobil ilovalar va xizmatlarni loyihalash. Foydalanuvchi ssenariylari, UI-kitlar va dizayn-tizimlar.</p>
+              <div class="course-specs"><div class="spec-item">📁 5 ta keys</div><div class="spec-item">🤝 Amaliyot</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">4 200 ₽/мес</span><span class="price-old">7 000 ₽</span></div>
-                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="UX/UI Дизайнер интерфейсов">Записаться</button>
+                <div class="price-box"><span class="price-current">560 000 so‘m/oy</span><span class="price-old">930 000 so‘m</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="UX/UI interfeys dizayneri">Yozilish</button>
               </div>
             </div>
           </article>
 
           <!-- Course 3 -->
-          <article class="course-card catalog-course-item" data-cat="graph">
+          <article class="course-card catalog-course-item" data-cat="graph" data-price="480000" data-duration="4">
             <div class="course-card-banner banner-graph">
-              <span class="course-badge-tag">Базовый</span>
-              <span class="course-duration-pill">4 месяца</span>
+              <span class="course-badge-tag">Bazaviy</span>
+              <span class="course-duration-pill">4 oy</span>
               <div class="course-banner-icon">🎨</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.88</strong> (195 отзывов)</span></div>
-              <h3 class="course-title">Графический дизайн и брендинг</h3>
-              <p class="course-desc">Создание логотипов, фирменных стилей, рекламных баннеров и полиграфии в Adobe Photoshop и Illustrator.</p>
-              <div class="course-specs"><div class="spec-item">📁 6 работ</div><div class="spec-item">🎯 Фриланс</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.88</strong> (195 ta fikr)</span></div>
+              <h3 class="course-title">Grafik dizayn va brending</h3>
+              <p class="course-desc">Adobe Photoshop va Illustrator’da logotiplar, firma uslubi, reklama bannerlari va poligrafiya mahsulotlarini yaratish.</p>
+              <div class="course-specs"><div class="spec-item">📁 6 ta ish</div><div class="spec-item">🎯 Frilans</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">3 600 ₽/мес</span><span class="price-old">6 000 ₽</span></div>
-                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Графический дизайн и брендинг">Записаться</button>
+                <div class="price-box"><span class="price-current">480 000 so‘m/oy</span><span class="price-old">800 000 so‘m</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Grafik dizayn va brending">Yozilish</button>
               </div>
             </div>
           </article>
 
           <!-- Course 4 -->
-          <article class="course-card catalog-course-item" data-cat="code">
+          <article class="course-card catalog-course-item" data-cat="code" data-price="690000" data-duration="9">
             <div class="course-card-banner banner-code">
               <span class="course-badge-tag">Frontend</span>
-              <span class="course-duration-pill">9 месяцев</span>
+              <span class="course-duration-pill">9 oy</span>
               <div class="course-banner-icon">💻</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.96</strong> (512 отзывов)</span></div>
-              <h3 class="course-title">Frontend-разработчик на React</h3>
-              <p class="course-desc">HTML5, CSS3, современный JavaScript, React, Next.js и TypeScript. Создание интерактивных приложений под ключ.</p>
-              <div class="course-specs"><div class="spec-item">📁 8 проектов</div><div class="spec-item">💼 Оффер</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.96</strong> (512 ta fikr)</span></div>
+              <h3 class="course-title">React asosida Frontend dasturchi</h3>
+              <p class="course-desc">HTML5, CSS3, zamonaviy JavaScript, React, Next.js va TypeScript. Interaktiv veb-ilovalarni to‘liq noldan yaratish.</p>
+              <div class="course-specs"><div class="spec-item">📁 8 ta loyiha</div><div class="spec-item">💼 Ish taklifi</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">5 100 ₽/мес</span><span class="price-old">8 500 ₽</span></div>
-                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Frontend-разработчик на React">Записаться</button>
+                <div class="price-box"><span class="price-current">690 000 so‘m/oy</span><span class="price-old">1 150 000 so‘m</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="React asosida Frontend dasturchi">Yozilish</button>
               </div>
             </div>
           </article>
 
           <!-- Course 5 -->
-          <article class="course-card catalog-course-item" data-cat="motion">
+          <article class="course-card catalog-course-item" data-cat="motion" data-price="590000" data-duration="6">
             <div class="course-card-banner banner-motion">
               <span class="course-badge-tag">3D Art</span>
-              <span class="course-duration-pill">6 месяцев</span>
+              <span class="course-duration-pill">6 oy</span>
               <div class="course-banner-icon">🎮</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.91</strong> (230 отзывов)</span></div>
-              <h3 class="course-title">3D-моделирование в Blender</h3>
-              <p class="course-desc">3D-моделирование для геймдева и рекламы: скульптинг, развертка, текстурирование в Substance Painter и свет.</p>
-              <div class="course-specs"><div class="spec-item">📁 4 3D-сцены</div><div class="spec-item">🚀 ArtStation</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.91</strong> (230 ta fikr)</span></div>
+              <h3 class="course-title">Blender dasturida 3D-modellashtirish</h3>
+              <p class="course-desc">Geymdev va reklama uchun 3D-modellashtirish: skulpting, UV-yoyish, Substance Painter’da teksturalash va yoritish.</p>
+              <div class="course-specs"><div class="spec-item">📁 4 ta 3D-sahna</div><div class="spec-item">🚀 ArtStation</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">4 400 ₽/мес</span><span class="price-old">7 300 ₽</span></div>
-                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="3D-моделирование в Blender">Записаться</button>
+                <div class="price-box"><span class="price-current">590 000 so‘m/oy</span><span class="price-old">980 000 so‘m</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Blender dasturida 3D-modellashtirish">Yozilish</button>
               </div>
             </div>
           </article>
 
           <!-- Course 6 -->
-          <article class="course-card catalog-course-item" data-cat="data">
+          <article class="course-card catalog-course-item" data-cat="data" data-price="750000" data-duration="10">
             <div class="course-card-banner banner-data">
               <span class="course-badge-tag">AI</span>
-              <span class="course-duration-pill">10 месяцев</span>
+              <span class="course-duration-pill">10 oy</span>
               <div class="course-banner-icon">📊</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.94</strong> (278 отзывов)</span></div>
-              <h3 class="course-title">Data Science и машинное обучение</h3>
-              <p class="course-desc">Python, анализ данных, SQL, алгоритмы машинного обучения и нейросети для прогнозирования и анализа рынка.</p>
-              <div class="course-specs"><div class="spec-item">📁 6 кейсов</div><div class="spec-item">💼 Оффер</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.94</strong> (278 ta fikr)</span></div>
+              <h3 class="course-title">Data Science va mashinaviy o‘qitish</h3>
+              <p class="course-desc">Python, ma’lumotlar tahlili, SQL, mashinaviy o‘qitish algoritmlari va bozorni prognozlash uchun neyrotarmoqlar.</p>
+              <div class="course-specs"><div class="spec-item">📁 6 ta keys</div><div class="spec-item">💼 Ish taklifi</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">5 500 ₽/мес</span><span class="price-old">9 200 ₽</span></div>
-                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Data Science и машинное обучение">Записаться</button>
+                <div class="price-box"><span class="price-current">750 000 so‘m/oy</span><span class="price-old">1 250 000 so‘m</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Data Science va mashinaviy o‘qitish">Yozilish</button>
               </div>
             </div>
           </article>
 
           <!-- Course 7 -->
-          <article class="course-card catalog-course-item" data-cat="marketing">
+          <article class="course-card catalog-course-item" data-cat="marketing" data-price="520000" data-duration="5">
             <div class="course-card-banner banner-data">
-              <span class="course-badge-tag">Маркетинг</span>
-              <span class="course-duration-pill">5 месяцев</span>
+              <span class="course-badge-tag">Marketing</span>
+              <span class="course-duration-pill">5 oy</span>
               <div class="course-banner-icon">🚀</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.89</strong> (164 отзыва)</span></div>
-              <h3 class="course-title">Интернет-маркетинг и трафик</h3>
-              <p class="course-desc">Контекстная реклама, таргет в соцсетях, веб-аналитика в Яндекс.Метрике и Google Analytics, стратегия запуска воронки продаж.</p>
-              <div class="course-specs"><div class="spec-item">📁 3 кампании</div><div class="spec-item">📈 Рост продаж</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.89</strong> (164 ta fikr)</span></div>
+              <h3 class="course-title">Internet-marketing va trafik</h3>
+              <p class="course-desc">Kontekst reklama, ijtimoiy tarmoqlarda target, Google Analytics va Yandex.Metrika’da veb-tahlil, savdo voronkasini ishga tushirish strategiyasi.</p>
+              <div class="course-specs"><div class="spec-item">📁 3 ta kampaniya</div><div class="spec-item">📈 Savdo o‘sishi</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">3 900 ₽/мес</span><span class="price-old">6 500 ₽</span></div>
-                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Интернет-маркетинг и трафик">Записаться</button>
+                <div class="price-box"><span class="price-current">520 000 so‘m/oy</span><span class="price-old">870 000 so‘m</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Internet-marketing va trafik">Yozilish</button>
               </div>
             </div>
           </article>
 
           <!-- Course 8 -->
-          <article class="course-card catalog-course-item" data-cat="code">
+          <article class="course-card catalog-course-item" data-cat="code" data-price="700000" data-duration="9">
             <div class="course-card-banner banner-code">
               <span class="course-badge-tag">Backend</span>
-              <span class="course-duration-pill">9 месяцев</span>
+              <span class="course-duration-pill">9 oy</span>
               <div class="course-banner-icon">🐍</div>
             </div>
             <div class="course-card-body">
-              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.97</strong> (340 отзывов)</span></div>
-              <h3 class="course-title">Python-разработчик с нуля</h3>
-              <p class="course-desc">Синтаксис Python, ООП, Django, FastAPI, базы данных PostgreSQL и Docker. Разработка backend-сервисов и API.</p>
-              <div class="course-specs"><div class="spec-item">📁 5 веб-сервисов</div><div class="spec-item">💼 Оффер</div></div>
+              <div class="course-rating-row"><span class="stars">★★★★★</span><span><strong>4.97</strong> (340 ta fikr)</span></div>
+              <h3 class="course-title">Noldan Python dasturchi</h3>
+              <p class="course-desc">Python sintaksisi, OOP, Django, FastAPI, PostgreSQL ma’lumotlar bazalari va Docker. Backend xizmatlar hamda API’lar ishlab chiqish.</p>
+              <div class="course-specs"><div class="spec-item">📁 5 ta veb-xizmat</div><div class="spec-item">💼 Ish taklifi</div></div>
               <div class="course-price-action">
-                <div class="price-box"><span class="price-current">5 200 ₽/мес</span><span class="price-old">8 700 ₽</span></div>
-                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Python-разработчик с нуля">Записаться</button>
+                <div class="price-box"><span class="price-current">700 000 so‘m/oy</span><span class="price-old">1 170 000 so‘m</span></div>
+                <button class="btn btn-primary btn-sm" data-open-modal data-course-title="Noldan Python dasturchi">Yozilish</button>
               </div>
             </div>
           </article>
@@ -282,28 +288,29 @@
             <div class="logo-badge">E</div>
             <div class="logo-text">E-<span>Mentor</span></div>
           </a>
-          <p class="footer-brand-desc">Образовательная онлайн-платформа востребованных digital-профессий с государственной лицензией.</p>
+          <p class="footer-brand-desc">Davlat litsenziyasiga ega talabgir digital kasblar bo‘yicha onlayn ta’lim platformasi.</p>
         </div>
 
         <div>
-          <h4 class="footer-title">Каталог</h4>
+          <h4 class="footer-title">Katalog</h4>
           <ul class="footer-nav">
-            <li><a href="course.html" class="footer-link">Motion-дизайн</a></li>
-            <li><a href="#" class="footer-link">UX/UI Дизайн</a></li>
-            <li><a href="#" class="footer-link">Разработка</a></li>
+            <li><a href="course.html" class="footer-link">Motion-dizayn</a></li>
+            <li><a href="courses.html?cat=ux" class="footer-link">UX/UI Dizayn</a></li>
+            <li><a href="courses.html?cat=code" class="footer-link">Dasturlash</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-title">Контакты</h4>
+          <h4 class="footer-title">Aloqa</h4>
           <ul class="footer-nav">
-            <li><span class="footer-link">📞 +7 (800) 555-35-35</span></li>
-            <li><span class="footer-link">✉️ support@e-mentor.ru</span></li>
+            <li><span class="footer-link">📞 +998 (71) 200-45-45</span></li>
+            <li><span class="footer-link">✉️ support@e-mentor.uz</span></li>
+            <li><span class="footer-link">📍 Toshkent sh., Amir Temur shoh ko‘chasi, 107B</span></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <div>© 2026 E-Mentor. Все права защищены.</div>
+        <div>© 2026 E-Mentor. Barcha huquqlar himoyalangan.</div>
       </div>
     </div>
   </footer>
@@ -311,28 +318,28 @@
   <!-- Universal Modal -->
   <div class="modal-overlay" id="enrollModal">
     <div class="modal-card">
-      <button class="modal-close-btn" id="modalCloseBtn">✕</button>
-      <h3 class="form-title" style="margin-top: 10px;">Запись на обучение</h3>
-      <p class="form-sub">Бронирование места со скидкой 40%</p>
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Oynani yopish">✕</button>
+      <h3 class="form-title" style="margin-top: 10px;">O‘qishga yozilish</h3>
+      <p class="form-sub">40% chegirma bilan joyni band qilish</p>
       <form data-validate id="catalogModalForm">
         <div class="form-group">
-          <label class="form-label" for="modalCourseName">Программа</label>
-          <input type="text" id="modalCourseName" class="form-input" readonly value="Курс из каталога">
+          <label class="form-label" for="modalCourseName">Dastur</label>
+          <input type="text" id="modalCourseName" class="form-input" readonly value="Katalogdagi kurs">
         </div>
         <div class="form-group">
-          <label class="form-label" for="studentNameCatalog">Имя</label>
-          <input type="text" id="studentNameCatalog" class="form-input" placeholder="Иван" required>
+          <label class="form-label" for="studentNameCatalog">Ismingiz</label>
+          <input type="text" id="studentNameCatalog" class="form-input" placeholder="Azizbek" required>
         </div>
         <div class="form-group">
-          <label class="form-label" for="studentPhoneCatalog">Телефон</label>
-          <input type="tel" id="studentPhoneCatalog" class="form-input" placeholder="+7 (999) 000-00-00" required>
+          <label class="form-label" for="studentPhoneCatalog">Telefon raqamingiz</label>
+          <input type="tel" id="studentPhoneCatalog" class="form-input" placeholder="+998 (90) 123-45-67" required>
         </div>
-        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 8px;">Записаться</button>
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 8px;">Yozilish</button>
       </form>
     </div>
   </div>
 
-  <button class="back-to-top" id="backToTopBtn" aria-label="Наверх">▲</button>
+  <button class="back-to-top" id="backToTopBtn" aria-label="Yuqoriga qaytish" title="Yuqoriga">▲</button>
   <script src="assets/js/main.js"></script>
 </body>
 </html>

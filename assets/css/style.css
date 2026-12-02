@@ -1153,7 +1153,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ==========================================================================
-   Format of Learning ("Как проходит обучение")
+   Format of Learning ("O'qish jarayoni")
    ========================================================================== */
 .learning-format {
   background: var(--bg-surface-alt);
@@ -1753,6 +1753,102 @@ h1, h2, h3, h4, h5, h6 {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
+}
+
+/* ==========================================================================
+   About Page Responsive Grids
+   ========================================================================== */
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-stats-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Navbar, Hero, Grids, About)
+   ========================================================================== */
+@media (max-width: 992px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: flex;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .floating-badge.badge-top-left {
+    left: 12px;
+    top: 16px;
+  }
+
+  .floating-badge.badge-bottom-right {
+    right: 12px;
+    bottom: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-row-2 {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .promo-timer-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .hero-main-img {
+    height: 360px;
+  }
+
+  .cta-section {
+    padding: 48px 20px;
+  }
+
+  .cta-title {
+    font-size: 1.85rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-badge {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+
+  .toast {
+    min-width: auto;
+    max-width: calc(100vw - 32px);
+  }
 }
 
 .back-to-top:hover {
